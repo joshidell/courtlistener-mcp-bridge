@@ -1,0 +1,16 @@
+# Never commit tokens or local settings
+.env
+.env.*
+!.env.example
+*token*
+!lib/token-file.sh
+*TOKEN*
+*.secret
+*.key
+secrets/
+.secrets/
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*~
